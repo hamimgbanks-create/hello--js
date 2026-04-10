@@ -1,0 +1,1 @@
+console.log("Galabuzi Hamim, 25, Python");
